@@ -1,0 +1,76 @@
+name: Build & Deploy Gallery Catalog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile catalog.json, themes.json & copy thumbnails
+        run: |
+          python - << 'EOF'
+          import json, pathlib, shutil
+          dist = pathlib.Path("dist")
+          if dist.exists():
+              shutil.rmtree(dist)
+          dist.mkdir(parents=True, exist_ok=True)
+
+          wallpapers = []
+          for p in sorted(pathlib.Path("wallpapers").glob("*/manifest.json")):
+              data = json.loads(p.read_text(encoding="utf-8"))
+              wallpapers.append(data)
+              dst_wp = dist / "wallpapers" / p.parent.name
+              dst_wp.mkdir(parents=True, exist_ok=True)
+              for img in p.parent.glob("thumb.*"):
+                  shutil.copy2(img, dst_wp / img.name)
+
+          themes = [
+              json.loads(p.read_text(encoding="utf-8"))
+              for p in sorted(pathlib.Path("themes").glob("*.json"))
+          ]
+          (dist / "catalog.json").write_text(
+              json.dumps({"version": 1, "wallpapers": wallpapers}, indent=2),
+              encoding="utf-8",
+          )
+          (dist / "themes.json").write_text(
+              json.dumps({"version": 1, "themes": themes}, indent=2),
+              encoding="utf-8",
+          )
+          (dist / "index.html").write_text(
+              f"""<!doctype html>
+          <html lang="en">
+          <head><meta charset="utf-8"><title>LivelyDreams Gallery</title>
+          <style>body{{background:#121318;color:#f1f5f9;font-family:system-ui,sans-serif;max-width:720px;margin:64px auto;padding:0 24px;line-height:1.6}}a{{color:#38bdf8}}</style></head>
+          <body><h1>LivelyDreams Gallery</h1>
+          <p>Official static catalog for <a href="https://github.com/jinsu-2005/LivelyDreams">LivelyDreams</a>.</p>
+          <ul><li><a href="catalog.json">catalog.json</a> ({len(wallpapers)} wallpapers)</li>
+          <li><a href="themes.json">themes.json</a> ({len(themes)} themes)</li></ul></body></html>""",
+              encoding="utf-8",
+          )
+          print(f"Built {len(wallpapers)} wallpapers and {len(themes)} themes.")
+          EOF
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

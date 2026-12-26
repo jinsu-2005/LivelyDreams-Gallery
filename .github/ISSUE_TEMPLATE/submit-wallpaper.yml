@@ -1,0 +1,38 @@
+name: Submit a Wallpaper or Theme
+description: Share an original, CC0, MIT, or CC-BY-4.0 live wallpaper or LivelyDreams app theme.
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Neon Mist
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Submission Type
+      options:
+        - Web Wallpaper (.zip, offline only — no external CDNs)
+        - Video Wallpaper (.mp4, 1080p/4K loop)
+        - App Theme (.json)
+    validations:
+      required: true
+  - type: input
+    id: author_url
+    attributes:
+      label: Author Profile URL
+      placeholder: https://github.com/your-name
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Preview Notes
+      description: Attach your .mp4 / .zip / .json and a 16:9 preview thumbnail below.
+  - type: checkboxes
+    id: license_confirm
+    attributes:
+      label: License Confirmation
+      options:
+        - label: I confirm this work is original or licensed under CC0-1.0 / MIT / CC-BY-4.0 and contains no copyrighted anime/game assets or remote tracking scripts.
+          required: true

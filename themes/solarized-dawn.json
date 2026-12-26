@@ -1,0 +1,28 @@
+{
+  "id": "solarized-dawn",
+  "name": "Solarized Dawn",
+  "subtitle": "Soft Warm Paper Light",
+  "author": "Community",
+  "license": "MIT",
+  "tags": ["Light", "Warm"],
+  "theme": {
+    "id": "solarized-dawn",
+    "name": "Solarized Dawn",
+    "subtitle": "Soft Warm Paper Light",
+    "author": "Community",
+    "is_dark": false,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#268BD2",
+    "bg_canvas": "#FDF6E3",
+    "bg_rail": "#EEE8D5",
+    "bg_surface": "#FAF3DE",
+    "bg_elevated": "#E6DFCB",
+    "bg_hover": "#DDD6C1",
+    "bg_popover": "#FDF6E3",
+    "bg_modal": "#FDF6E3",
+    "text_primary": "#2C3539",
+    "text_secondary": "#586E75",
+    "text_muted": "#839496"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "aurora-silk",
+  "title": "Aurora Silk",
+  "author": "Jinsu J",
+  "author_url": "https://github.com/jinsu-2005",
+  "kind": "web",
+  "tags": [
+    "WebGL",
+    "Ambient",
+    "Shader"
+  ],
+  "license": "CC0-1.0",
+  "size_mb": 0.26,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/aurora-silk/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/aurora-silk.zip",
+  "sha256": "e1c59f6d1d4976873fd967a43583a764716965a2beb9438d12b1606c114551b0",
+  "preview_accent": "#38BDF8",
+  "bundled_source_hint": "Aurora Silk"
+}

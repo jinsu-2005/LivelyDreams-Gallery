@@ -1,0 +1,28 @@
+{
+  "id": "rose-pine",
+  "name": "Rose Pine",
+  "subtitle": "Velvet Soho Warmth",
+  "author": "Community",
+  "license": "MIT",
+  "tags": ["Dark", "Warm"],
+  "theme": {
+    "id": "rose-pine",
+    "name": "Rose Pine",
+    "subtitle": "Velvet Soho Warmth",
+    "author": "Community",
+    "is_dark": true,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#EBBCBA",
+    "bg_canvas": "#191724",
+    "bg_rail": "#1F1D2E",
+    "bg_surface": "#26233A",
+    "bg_elevated": "#302D47",
+    "bg_hover": "#3A3656",
+    "bg_popover": "#211E33",
+    "bg_modal": "#191724",
+    "text_primary": "#E0DEF4",
+    "text_secondary": "#908CAA",
+    "text_muted": "#6E6A86"
+  }
+}

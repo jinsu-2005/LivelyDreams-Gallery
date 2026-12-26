@@ -1,0 +1,28 @@
+{
+  "id": "catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "subtitle": "Soothing Pastel Dark",
+  "author": "Catppuccin",
+  "license": "MIT",
+  "tags": ["Dark", "Pastel"],
+  "theme": {
+    "id": "catppuccin-mocha",
+    "name": "Catppuccin Mocha",
+    "subtitle": "Soothing Pastel Dark",
+    "author": "Catppuccin",
+    "is_dark": true,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#CBA6F7",
+    "bg_canvas": "#1E1E2E",
+    "bg_rail": "#181825",
+    "bg_surface": "#26263A",
+    "bg_elevated": "#313244",
+    "bg_hover": "#3E4056",
+    "bg_popover": "#232334",
+    "bg_modal": "#1E1E2E",
+    "text_primary": "#CDD6F4",
+    "text_secondary": "#A6ADC8",
+    "text_muted": "#7F849C"
+  }
+}

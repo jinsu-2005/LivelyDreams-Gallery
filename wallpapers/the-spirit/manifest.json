@@ -1,0 +1,20 @@
+{
+  "id": "the-spirit",
+  "title": "The Spirit",
+  "author": "Edan Kwan",
+  "author_url": "https://github.com/edankwan/The-Spirit",
+  "kind": "web",
+  "tags": [
+    "WebGL",
+    "Interactive",
+    "Shader"
+  ],
+  "license": "MIT",
+  "size_mb": 0.6,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/the-spirit/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/the-spirit.zip",
+  "sha256": "d1a8acf1034ae4e641f3f6a14c0610a8c0f50fca6ddb9e3f7c8f68e1b1a7f195",
+  "preview_accent": "#E2E8F0",
+  "bundled_source_hint": "The Spirit"
+}

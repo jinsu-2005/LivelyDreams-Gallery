@@ -1,0 +1,28 @@
+{
+  "id": "cyber-amber",
+  "name": "Cyber Amber",
+  "subtitle": "Warm Graphite & Gold",
+  "author": "Jinsu J",
+  "license": "GPL-3.0",
+  "tags": ["Dark", "Gold"],
+  "theme": {
+    "id": "cyber-amber",
+    "name": "Cyber Amber",
+    "subtitle": "Warm Graphite & Gold",
+    "author": "Jinsu J",
+    "is_dark": true,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#F59E0B",
+    "bg_canvas": "#141210",
+    "bg_rail": "#191613",
+    "bg_surface": "#221E19",
+    "bg_elevated": "#2C261F",
+    "bg_hover": "#383026",
+    "bg_popover": "#1F1B16",
+    "bg_modal": "#181512",
+    "text_primary": "#FAF3E8",
+    "text_secondary": "#C4B7A6",
+    "text_muted": "#8D8070"
+  }
+}

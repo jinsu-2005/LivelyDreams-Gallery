@@ -1,0 +1,22 @@
+{
+  "id": "cosmic-starfield-warp",
+  "title": "Cosmic Starfield Warp",
+  "author": "Jinsu J",
+  "author_url": "https://github.com/jinsu-2005",
+  "kind": "web",
+  "tags": [
+    "Audio Reactive",
+    "Space",
+    "Warp",
+    "Interactive",
+    "Shader"
+  ],
+  "license": "CC0-1.0",
+  "size_mb": 0.79,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/cosmic-starfield-warp/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/cosmic-starfield-warp.zip",
+  "sha256": "3e698c1342db3dc2a0fa8a17506649c5dcc300df08938aa545b6d0c0ae47f384",
+  "preview_accent": "#A855F7",
+  "bundled_source_hint": "Cosmic Starfield Warp"
+}

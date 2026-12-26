@@ -1,0 +1,28 @@
+{
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "subtitle": "Neon Dusk Indigo",
+  "author": "Community",
+  "license": "MIT",
+  "tags": ["Dark", "Indigo"],
+  "theme": {
+    "id": "tokyo-night",
+    "name": "Tokyo Night",
+    "subtitle": "Neon Dusk Indigo",
+    "author": "Community",
+    "is_dark": true,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#7AA2F7",
+    "bg_canvas": "#1A1B26",
+    "bg_rail": "#16161E",
+    "bg_surface": "#24283B",
+    "bg_elevated": "#292E42",
+    "bg_hover": "#333A52",
+    "bg_popover": "#1F2335",
+    "bg_modal": "#1A1B26",
+    "text_primary": "#C0CAF5",
+    "text_secondary": "#9AA5CE",
+    "text_muted": "#6B749A"
+  }
+}

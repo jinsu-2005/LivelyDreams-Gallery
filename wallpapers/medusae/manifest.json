@@ -1,0 +1,20 @@
+{
+  "id": "medusae",
+  "title": "Medusae",
+  "author": "Jay Weeks",
+  "author_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery",
+  "kind": "web",
+  "tags": [
+    "WebGL",
+    "Interactive",
+    "Shader"
+  ],
+  "license": "MIT",
+  "size_mb": 1.37,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/medusae/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/medusae.zip",
+  "sha256": "129d3794641ae7f180847964bb6aadfbdccbd65f076a6842ffd544754b1a6345",
+  "preview_accent": "#C084FC",
+  "bundled_source_hint": "Medusae"
+}

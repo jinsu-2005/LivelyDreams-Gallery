@@ -1,0 +1,28 @@
+{
+  "id": "gruvbox-charcoal",
+  "name": "Gruvbox Charcoal",
+  "subtitle": "Retro Warm Studio",
+  "author": "Community",
+  "license": "MIT",
+  "tags": ["Dark", "Retro"],
+  "theme": {
+    "id": "gruvbox-charcoal",
+    "name": "Gruvbox Charcoal",
+    "subtitle": "Retro Warm Studio",
+    "author": "Community",
+    "is_dark": true,
+    "is_system_default": false,
+    "is_custom": true,
+    "default_accent": "#FABD2F",
+    "bg_canvas": "#1D2021",
+    "bg_rail": "#282828",
+    "bg_surface": "#32302F",
+    "bg_elevated": "#3C3836",
+    "bg_hover": "#504945",
+    "bg_popover": "#282828",
+    "bg_modal": "#1D2021",
+    "text_primary": "#EBDBB2",
+    "text_secondary": "#BDAE93",
+    "text_muted": "#928374"
+  }
+}

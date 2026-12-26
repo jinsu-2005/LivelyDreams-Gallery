@@ -1,0 +1,19 @@
+{
+  "id": "minimal-glass-clock",
+  "title": "Minimal Glass Clock",
+  "author": "Jinsu J",
+  "author_url": "https://github.com/jinsu-2005",
+  "kind": "web",
+  "tags": [
+    "Clock",
+    "Minimal"
+  ],
+  "license": "CC0-1.0",
+  "size_mb": 0.57,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/minimal-glass-clock/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/minimal-glass-clock.zip",
+  "sha256": "a6c6bb0790a24a54fae8a40ea1044d5600940b02796753425c1623ef8cb64bc8",
+  "preview_accent": "#818CF8",
+  "bundled_source_hint": "Minimal Glass Clock"
+}

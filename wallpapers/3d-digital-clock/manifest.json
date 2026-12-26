@@ -1,0 +1,20 @@
+{
+  "id": "3d-digital-clock",
+  "title": "3D Digital Clock",
+  "author": "David Khourshid",
+  "author_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery",
+  "kind": "web",
+  "tags": [
+    "Clock",
+    "Minimal",
+    "3D"
+  ],
+  "license": "MIT",
+  "size_mb": 1.19,
+  "resolution": "Responsive Web",
+  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/3d-digital-clock/thumb.png",
+  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/3d-digital-clock.zip",
+  "sha256": "dfcce1ab1aee4bfb00c7b44a990cd50be45660227fec52af195d0f9876ae4ce8",
+  "preview_accent": "#38BDF8",
+  "bundled_source_hint": "3D Digital Clock"
+}
