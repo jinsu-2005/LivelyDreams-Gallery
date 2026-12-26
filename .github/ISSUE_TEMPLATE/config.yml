@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse Live Web Gallery
+    url: https://jinsu-2005.github.io/LivelyDreams-Gallery/
+    about: Preview all community wallpapers and app themes before submitting.
+  - name: Contribution Guide & Schemas
+    url: https://github.com/jinsu-2005/LivelyDreams-Gallery/blob/main/CONTRIBUTING.md
+    about: Packaging rules, thumbnail specs, manifest schemas, and PR steps.
+  - name: LivelyDreams App Issues & Features
+    url: https://github.com/jinsu-2005/LivelyDreams/issues
+    about: Report bugs or request features in the LivelyDreams desktop app.
+  - name: Web Wallpaper Compatibility Guide
+    url: https://github.com/jinsu-2005/LivelyDreams/blob/main/docs/WEB_WALLPAPER_COMPATIBILITY.md
+    about: Build one universal ZIP compatible with Lively, Wallpaper Engine Web, Sucrose & DesktopHut.

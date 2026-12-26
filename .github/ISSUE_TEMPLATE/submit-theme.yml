@@ -1,0 +1,78 @@
+name: Submit an App Theme
+description: Share a custom color theme (.json) for LivelyDreams Studio — no Git required!
+title: "[Theme] "
+labels: ["submission", "theme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a custom color palette for **LivelyDreams Studio**!
+        - You can paste the JSON directly below OR drag-and-drop a `.json` file.
+        - See [`CONTRIBUTING.md`](https://github.com/jinsu-2005/LivelyDreams-Gallery/blob/main/CONTRIBUTING.md#app-theme-themesslugjson) for the full 11-color schema.
+        - Once a maintainer adds `approved`, your theme is automatically published to `themes.json`.
+
+  - type: input
+    id: name
+    attributes:
+      label: Theme Name
+      placeholder: Nordic Dusk
+    validations:
+      required: true
+
+  - type: input
+    id: slug
+    attributes:
+      label: Slug / ID (optional)
+      description: Lowercase kebab-case ID (auto-generated from Theme Name if blank).
+      placeholder: nordic-dusk
+
+  - type: input
+    id: subtitle
+    attributes:
+      label: Subtitle
+      placeholder: Muted Slate Dark
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Name
+      placeholder: Your Name or GitHub handle
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: e.g. `MIT`, `CC0-1.0`, `GPL-3.0`.
+      placeholder: MIT
+    validations:
+      required: true
+
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated tags (e.g. `Dark, Pastel` or `Light, Warm`).
+      placeholder: Dark, Slate
+    validations:
+      required: true
+
+  - type: textarea
+    id: theme_json
+    attributes:
+      label: Theme JSON (paste or attach `.json`)
+      description: Paste either the full theme envelope or just the `theme` object with all 11 `#RRGGBB` colors (or drag-and-drop a `.json` file).
+      render: json
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I confirm this theme JSON is original or properly credited under the selected license and has readable text contrast.
+          required: true

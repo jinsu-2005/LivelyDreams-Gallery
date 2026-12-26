@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LivelyDreams Gallery — Community Wallpapers &amp; Themes</title>
+  <meta name="description" content="Official community wallpaper and theme catalog for LivelyDreams. Free, open, SHA-256 verified live wallpapers and themes." />
+  <style>
+    :root {
+      --bg: #111216;
+      --surface: #1a1c23;
+      --surface-hover: #22252e;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #34d399;
+      --accent-blue: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI Variable", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 16px;
+      align-items: center; justify-content: space-between;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.94rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 15px; border-radius: 9px; font-size: 0.88rem; font-weight: 600;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      cursor: pointer; transition: background 0.15s, border-color 0.15s, transform 0.12s;
+    }
+    .btn:hover { background: var(--surface-hover); border-color: rgba(255,255,255,0.18); }
+    .btn-primary { background: var(--accent); color: #052e16; border-color: transparent; }
+    .btn-primary:hover { background: #4ade80; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      margin: 22px 0 18px;
+    }
+    .tabs, .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      padding: 6px 13px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+      cursor: pointer;
+    }
+    .chip.active, .chip:hover { color: var(--text); border-color: var(--accent-blue); background: rgba(56,189,248,0.12); }
+    .search {
+      min-width: 220px; padding: 8px 13px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 0.88rem; outline: none;
+    }
+    .search:focus { border-color: var(--accent-blue); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.2); }
+    .thumb-wrap { position: relative; aspect-ratio: 16 / 9; background: #0b0c10; overflow: hidden; }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge {
+      position: absolute; top: 10px; left: 10px;
+      padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
+      background: rgba(17,18,22,0.82); color: #fff; border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(6px);
+    }
+    .card-body { padding: 13px 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .card-title { margin: 0; font-size: 1rem; font-weight: 700; }
+    .meta { color: var(--muted); font-size: 0.8rem; display: flex; flex-wrap: wrap; gap: 6px 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag {
+      font-size: 0.72rem; padding: 2px 8px; border-radius: 6px;
+      background: rgba(255,255,255,0.06); color: #d1d5db;
+    }
+    .card-foot { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; align-items: center; }
+    .card-foot .btn { padding: 6px 11px; font-size: 0.8rem; flex: 1; justify-content: center; }
+    .swatch {
+      height: 82px; margin: 12px 12px 0; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.12); position: relative; overflow: hidden;
+    }
+    .swatch-rail { position: absolute; left: 0; top: 0; bottom: 0; width: 32%; }
+    .swatch-bar { position: absolute; left: 40%; top: 20px; width: 50%; height: 18px; border-radius: 5px; }
+    .swatch-pill { position: absolute; left: 40%; top: 46px; width: 32%; height: 16px; border-radius: 5px; }
+    .swatch-dot { position: absolute; left: 10px; top: 20px; width: 18%; height: 7px; border-radius: 4px; }
+    .empty { color: var(--muted); padding: 40px 20px; text-align: center; grid-column: 1 / -1; }
+    footer {
+      margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between;
+      color: var(--muted); font-size: 0.85rem;
+    }
+    footer a:hover { color: var(--text); text-decoration: underline; }
+    .stats { color: var(--muted); font-size: 0.84rem; margin-bottom: 12px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>LivelyDreams Gallery</h1>
+        <p>Community live wallpapers &amp; app themes synced directly into <a href="https://github.com/jinsu-2005/LivelyDreams" style="color:var(--accent-blue)">LivelyDreams</a>.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=submit-wallpaper.yml">+ Submit Wallpaper</a>
+        <a class="btn" href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=submit-theme.yml">+ Submit Theme</a>
+        <a class="btn" href="https://github.com/jinsu-2005/LivelyDreams-Gallery">GitHub Repo</a>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="tabs">
+        <button class="chip active" data-tab="wallpapers">Wallpapers</button>
+        <button class="chip" data-tab="themes">App Themes</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search title, author, tag..." aria-label="Search gallery" />
+    </div>
+
+    <div class="chips" id="wp-filters" style="margin-bottom: 14px;">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="audio">Audio Reactive</button>
+      <button class="chip" data-filter="interactive">Interactive</button>
+      <button class="chip" data-filter="shader">Shaders / WebGL</button>
+      <button class="chip" data-filter="clock">Clocks</button>
+      <button class="chip" data-filter="rain">Rain / Calm</button>
+    </div>
+
+    <div class="stats" id="stats">Loading catalog...</div>
+    <main class="grid" id="grid"></main>
+
+    <footer>
+      <div>
+        JSON API: <a href="catalog.json">catalog.json</a> · <a href="themes.json">themes.json</a> ·
+        <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/blob/main/CONTRIBUTING.md">Contribution Guide</a>
+      </div>
+      <div>
+        <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=report-wallpaper.yml">Report / Takedown</a> ·
+        <a href="https://jinsu-2005.github.io/LivelyDreams/">Download LivelyDreams</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const state = { tab: "wallpapers", filter: "all", q: "", wallpapers: [], themes: [] };
+    const grid = document.getElementById("grid");
+    const stats = document.getElementById("stats");
+    const wpFilters = document.getElementById("wp-filters");
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    }
+
+    function matchesWpFilter(w, f) {
+      if (f === "all") return true;
+      const hay = (w.tags || []).join(" ").toLowerCase();
+      if (f === "audio") return hay.includes("audio");
+      if (f === "interactive") return hay.includes("interactive") || hay.includes("fluid");
+      if (f === "shader") return hay.includes("shader") || hay.includes("webgl") || hay.includes("ocean") || hay.includes("ambient");
+      if (f === "clock") return hay.includes("clock");
+      if (f === "rain") return hay.includes("rain") || hay.includes("calm");
+      return true;
+    }
+
+    function render() {
+      const q = state.q.trim().toLowerCase();
+      wpFilters.classList.toggle("hidden", state.tab !== "wallpapers");
+      grid.innerHTML = "";
+
+      if (state.tab === "wallpapers") {
+        const list = state.wallpapers.filter(w => {
+          if (!matchesWpFilter(w, state.filter)) return false;
+          if (!q) return true;
+          return [w.title, w.author, w.kind, w.license, ...(w.tags || [])].join(" ").toLowerCase().includes(q);
+        });
+        stats.textContent = `Showing ${list.length} of ${state.wallpapers.length} wallpapers · Hover any card for animated preview.`;
+        if (!list.length) {
+          grid.innerHTML = `<div class="empty">No matching wallpapers found. <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=submit-wallpaper.yml" style="color:var(--accent)">Submit the first one!</a></div>`;
+          return;
+        }
+        for (const w of list) {
+          const card = document.createElement("article");
+          card.className = "card";
+          const tagsHtml = (w.tags || []).slice(0, 4).map(t => `<span class="tag">${esc(t)}</span>`).join("");
+          const thumb = esc(w.thumb_url || "");
+          const size = w.size_mb ? `${Number(w.size_mb).toFixed(2)} MB` : "";
+          const shaShort = w.sha256 ? w.sha256.slice(0, 10) + "…" : "";
+          card.innerHTML = `
+            <div class="thumb-wrap">
+              <img src="${thumb}" alt="${esc(w.title)}" loading="lazy" />
+              <span class="badge" style="border-color:${esc(w.preview_accent || "#38BDF8")}66">${esc((w.kind || "web").toUpperCase())}</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title">${esc(w.title)}</h2>
+              <div class="meta">
+                <span>by ${w.author_url ? `<a href="${esc(w.author_url)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(w.author)}</a>` : esc(w.author)}</span>
+                ${size ? `<span>${esc(size)}</span>` : ""}
+                <span>${esc(w.license || "")}</span>
+              </div>
+              <div class="tags">${tagsHtml}</div>
+              <div class="card-foot">
+                ${w.download_url ? `<a class="btn btn-primary" href="${esc(w.download_url)}">Download</a>` : ""}
+                ${w.sha256 ? `<button class="btn" data-sha="${esc(w.sha256)}" title="${esc(w.sha256)}">SHA-256 ${esc(shaShort)}</button>` : ""}
+              </div>
+            </div>
+          `;
+          if (w.preview_url) {
+            const img = card.querySelector("img");
+            card.addEventListener("mouseenter", () => { img.src = w.preview_url; });
+            card.addEventListener("mouseleave", () => { img.src = w.thumb_url; });
+          }
+          const copyBtn = card.querySelector("[data-sha]");
+          if (copyBtn) {
+            copyBtn.addEventListener("click", () => {
+              navigator.clipboard?.writeText(copyBtn.dataset.sha);
+              const old = copyBtn.textContent;
+              copyBtn.textContent = "Copied!";
+              setTimeout(() => copyBtn.textContent = old, 1200);
+            });
+          }
+          grid.appendChild(card);
+        }
+      } else {
+        const list = state.themes.filter(t => {
+          if (!q) return true;
+          return [t.name, t.subtitle, t.author, t.license, ...(t.tags || [])].join(" ").toLowerCase().includes(q);
+        });
+        stats.textContent = `Showing ${list.length} of ${state.themes.length} app themes · Install directly in LivelyDreams Discover.`;
+        if (!list.length) {
+          grid.innerHTML = `<div class="empty">No matching themes found.</div>`;
+          return;
+        }
+        for (const t of list) {
+          const th = t.theme || {};
+          const card = document.createElement("article");
+          card.className = "card";
+          const tagsHtml = (t.tags || []).map(tag => `<span class="tag">${esc(tag)}</span>`).join("");
+          card.innerHTML = `
+            <div class="swatch" style="background:${esc(th.bg_canvas || "#1c1c1c")}">
+              <div class="swatch-rail" style="background:${esc(th.bg_rail || "#222")}"></div>
+              <div class="swatch-dot" style="background:${esc(th.default_accent || "#38bdf8")}"></div>
+              <div class="swatch-bar" style="background:${esc(th.bg_surface || "#2b2b2b")}"></div>
+              <div class="swatch-pill" style="background:${esc(th.default_accent || "#38bdf8")}44;border:1px solid ${esc(th.default_accent || "#38bdf8")}"></div>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title">${esc(t.name)}</h2>
+              <div class="meta"><span>${esc(t.subtitle)}</span><span>by ${esc(t.author)}</span><span>${esc(t.license)}</span></div>
+              <div class="tags">${tagsHtml}</div>
+              <div class="card-foot">
+                <a class="btn" href="https://github.com/jinsu-2005/LivelyDreams-Gallery/blob/main/themes/${esc(t.id)}.json" target="_blank" rel="noopener">View JSON</a>
+              </div>
+            </div>
+          `;
+          grid.appendChild(card);
+        }
+      }
+    }
+
+    document.querySelectorAll("[data-tab]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-tab]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.tab = btn.dataset.tab;
+        render();
+      });
+    });
+
+    document.querySelectorAll("#wp-filters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#wp-filters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.filter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    document.getElementById("search").addEventListener("input", e => {
+      state.q = e.target.value;
+      render();
+    });
+
+    Promise.all([
+      fetch("catalog.json").then(r => r.json()).catch(() => ({ wallpapers: [] })),
+      fetch("themes.json").then(r => r.json()).catch(() => ({ themes: [] }))
+    ]).then(([cat, th]) => {
+      state.wallpapers = cat.wallpapers || [];
+      state.themes = th.themes || [];
+      render();
+    });
+  </script>
+</body>
+</html>

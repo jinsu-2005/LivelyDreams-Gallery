@@ -1,38 +1,142 @@
-name: Submit a Wallpaper or Theme
-description: Share an original, CC0, MIT, or CC-BY-4.0 live wallpaper or LivelyDreams app theme.
-labels: ["submission"]
+name: Submit a Wallpaper
+description: Upload a new live wallpaper (.zip web pack or .mp4 video loop) — no Git required!
+title: "[Wallpaper] "
+labels: ["submission", "wallpaper"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing with the **LivelyDreams** community!
+        - Drag & drop your `.zip` or `.mp4`, `thumb.png` (16:9), and optional `preview.gif` into the fields below (GitHub allows up to **25 MB** per attached file).
+        - For files larger than 25 MB, paste a direct `https://` download URL (for example, a GitHub Release link).
+        - An automated bot will validate your submission in ~15 seconds. Once a maintainer adds `approved`, it publishes live to the Discover tab automatically!
+
   - type: input
     id: title
     attributes:
       label: Title
+      description: Clean display name shown in the Discover gallery.
       placeholder: Neon Mist
     validations:
       required: true
+
+  - type: input
+    id: slug
+    attributes:
+      label: Slug / ID (optional)
+      description: Lowercase kebab-case folder name (e.g. `neon-mist`). Leave blank to auto-generate from Title.
+      placeholder: neon-mist
+
   - type: dropdown
     id: kind
     attributes:
-      label: Submission Type
+      label: Wallpaper Type
       options:
-        - Web Wallpaper (.zip, offline only — no external CDNs)
-        - Video Wallpaper (.mp4, 1080p/4K loop)
-        - App Theme (.json)
+        - web
+        - video
     validations:
       required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Name
+      description: Creator credit displayed on the wallpaper card.
+      placeholder: Your Name or GitHub handle
+    validations:
+      required: true
+
   - type: input
     id: author_url
     attributes:
-      label: Author Profile URL
+      label: Author Profile URL (optional)
       placeholder: https://github.com/your-name
-  - type: textarea
-    id: description
+
+  - type: input
+    id: tags
     attributes:
-      label: Description & Preview Notes
-      description: Attach your .mp4 / .zip / .json and a 16:9 preview thumbnail below.
-  - type: checkboxes
-    id: license_confirm
+      label: Tags
+      description: Comma-separated (2–5 tags). Use tags like `Audio Reactive`, `Interactive`, `Shader`, `WebGL`, `Clock`, `Minimal`, `Rain`, `Space`, `Ocean`, `Nature`, `Fluid`, `Neon`, `Synthwave`, `Calm`, `Ambient`, `Anime`, `3D`.
+      placeholder: Interactive, Shader, Ambient
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
     attributes:
-      label: License Confirmation
+      label: License
+      description: Choose the license that covers this wallpaper. Preferred for new uploads are CC0-1.0, MIT, or CC-BY-4.0.
       options:
-        - label: I confirm this work is original or licensed under CC0-1.0 / MIT / CC-BY-4.0 and contains no copyrighted anime/game assets or remote tracking scripts.
+        - CC0-1.0
+        - MIT
+        - CC-BY-4.0
+        - CC-BY-SA-4.0
+        - CC-BY-NC-4.0
+        - CC-BY-NC-SA-4.0
+        - CC-BY-NC-SA-3.0
+        - GPL-3.0
+        - Apache-2.0
+        - BSD-3-Clause
+        - Community
+    validations:
+      required: true
+
+  - type: input
+    id: resolution
+    attributes:
+      label: Resolution
+      description: Use `Responsive Web` for HTML/WebGL packs, or e.g. `1920x1080` / `3840x2160` for `.mp4` videos.
+      placeholder: Responsive Web
+    validations:
+      required: true
+
+  - type: input
+    id: preview_accent
+    attributes:
+      label: Preview Accent Color
+      description: Hex color `#RRGGBB` matching the wallpaper palette.
+      placeholder: "#38BDF8"
+
+  - type: textarea
+    id: package
+    attributes:
+      label: Package Upload or Download URL
+      description: Drag & drop your `.zip` (web wallpaper with `index.html`) or `.mp4` (video loop) here, OR paste a direct `https://` download link if larger than 25 MB.
+      placeholder: Drop your .zip / .mp4 file here, or paste https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: thumbnail
+    attributes:
+      label: Thumbnail Image (16:9)
+      description: Drag & drop a `16:9` PNG/JPG/WebP screenshot (`1280x720` or `640x360` recommended), OR paste a direct `https://` image URL.
+      placeholder: Drop thumb.png here...
+    validations:
+      required: true
+
+  - type: textarea
+    id: preview_gif
+    attributes:
+      label: Animated Hover Preview GIF (optional)
+      description: Optional 3–5 second looping `preview.gif` (under 2 MB recommended) shown when users hover your card in Discover.
+      placeholder: Drop preview.gif here (optional)...
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Description & Credits (optional)
+      description: Brief description, controls/properties included, audio reactivity notes, or source attribution.
+      placeholder: Interactive WebGL shader with mouse parallax and WASAPI audio reactivity.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety & Copyright Checklist
+      options:
+        - label: I own this work or have permission to share it under the selected license, with proper credit to the original creator.
+          required: true
+        - label: My package contains NO executables (`.exe`, `.dll`, `.bat`, `.ps1`, etc.), NO malware, and NO tracking/analytics scripts.
+          required: true
+        - label: For web wallpapers, assets are bundled locally (offline-friendly) and the wallpaper is safe-for-work (no NSFW/explicit content).
           required: true

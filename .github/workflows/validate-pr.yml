@@ -3,6 +3,16 @@ name: Validate Gallery PR
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - "wallpapers/**"
+      - "themes/**"
+      - "scripts/**"
+      - ".github/**"
+
+permissions:
+  contents: read
 
 jobs:
   validate:
@@ -12,42 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate theme and wallpaper manifests
-        run: |
-          python - << 'EOF'
-          import json, pathlib, re, sys
-
-          HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
-          ALLOWED_LICENSES = {"CC0-1.0", "MIT", "CC-BY-4.0", "CC-BY-NC-SA-3.0", "GPL-3.0", "GPL-3.0-only", "Community"}
-          COLOR_KEYS = [
-              "default_accent", "bg_canvas", "bg_rail", "bg_surface", "bg_elevated",
-              "bg_hover", "bg_popover", "bg_modal", "text_primary", "text_secondary", "text_muted"
-          ]
-          errors = []
-
-          for p in sorted(pathlib.Path("themes").glob("*.json")):
-              data = json.loads(p.read_text(encoding="utf-8"))
-              if data.get("license") not in ALLOWED_LICENSES:
-                  errors.append(f"{p}: disallowed license {data.get('license')}")
-              th = data.get("theme", {})
-              for k in COLOR_KEYS:
-                  if not HEX.match(str(th.get(k, ""))):
-                      errors.append(f"{p}: invalid hex for theme.{k}: {th.get(k)}")
-
-          for p in sorted(pathlib.Path("wallpapers").glob("*/manifest.json")):
-              data = json.loads(p.read_text(encoding="utf-8"))
-              if data.get("license") not in ALLOWED_LICENSES:
-                  errors.append(f"{p}: disallowed license {data.get('license')}")
-              dl = str(data.get("download_url", ""))
-              if dl and not dl.startswith("https://"):
-                  errors.append(f"{p}: download_url must use https://")
-              sha = str(data.get("sha256", ""))
-              if dl and not re.match(r"^[0-9a-fA-F]{64}$", sha):
-                  errors.append(f"{p}: sha256 required when download_url is set")
-
-          if errors:
-              for e in errors:
-                  print("ERROR:", e)
-              sys.exit(1)
-          print("All gallery manifests are valid.")
-          EOF
+      - name: Validate themes, wallpaper manifests & local assets
+        run: python scripts/validate_gallery.py
+      - name: Syntax-check Python scripts
+        run: python -m py_compile scripts/validate_gallery.py scripts/process_submission.py
