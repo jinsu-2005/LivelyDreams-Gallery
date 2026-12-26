@@ -1,20 +1,21 @@
 {
-  "id": "fluid-velvet",
-  "title": "Fluid Velvet",
-  "author": "Jinsu J",
-  "author_url": "https://github.com/jinsu-2005",
-  "kind": "web",
-  "tags": [
-    "Interactive",
-    "Fluid",
-    "Ambient"
-  ],
-  "license": "CC0-1.0",
-  "size_mb": 0.49,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluid-velvet/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/fluid-velvet.zip",
-  "sha256": "a51e268f2a61a6a3b1bf033927d173dd83c8b8da7a2b5cbbdaf21ac2f8dac9c7",
-  "preview_accent": "#A78BFA",
-  "bundled_source_hint": "Fluid Velvet"
+    "id":  "fluid-velvet",
+    "title":  "Fluid Velvet",
+    "author":  "Jinsu J",
+    "author_url":  "https://github.com/jinsu-2005",
+    "kind":  "web",
+    "tags":  [
+                 "Interactive",
+                 "Fluid",
+                 "Ambient"
+             ],
+    "license":  "CC0-1.0",
+    "size_mb":  0.49,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluid-velvet/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/fluid-velvet.zip",
+    "sha256":  "a51e268f2a61a6a3b1bf033927d173dd83c8b8da7a2b5cbbdaf21ac2f8dac9c7",
+    "preview_accent":  "#A78BFA",
+    "bundled_source_hint":  "Fluid Velvet",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluid-velvet/preview.gif"
 }

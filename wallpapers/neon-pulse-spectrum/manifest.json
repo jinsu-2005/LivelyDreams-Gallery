@@ -1,21 +1,22 @@
 {
-  "id": "neon-pulse-spectrum",
-  "title": "Neon Pulse Spectrum",
-  "author": "Jinsu J",
-  "author_url": "https://github.com/jinsu-2005",
-  "kind": "web",
-  "tags": [
-    "Audio Reactive",
-    "Visualizer",
-    "Neon",
-    "Interactive"
-  ],
-  "license": "CC0-1.0",
-  "size_mb": 0.57,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/neon-pulse-spectrum/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/neon-pulse-spectrum.zip",
-  "sha256": "040b4c723f9f5bf697ee67c47c0efcf5cfb0a5c71ac444ead2106064f25c3e5f",
-  "preview_accent": "#38BDF8",
-  "bundled_source_hint": "Neon Pulse Spectrum"
+    "id":  "neon-pulse-spectrum",
+    "title":  "Neon Pulse Spectrum",
+    "author":  "Jinsu J",
+    "author_url":  "https://github.com/jinsu-2005",
+    "kind":  "web",
+    "tags":  [
+                 "Audio Reactive",
+                 "Visualizer",
+                 "Neon",
+                 "Interactive"
+             ],
+    "license":  "CC0-1.0",
+    "size_mb":  0.34,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/neon-pulse-spectrum/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/neon-pulse-spectrum.zip",
+    "sha256":  "4d01c2024fa4837bc514fc95a41ed08d28bf79c09a28fbd3c147d4a88784eccb",
+    "preview_accent":  "#38BDF8",
+    "bundled_source_hint":  "Neon Pulse Spectrum",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/neon-pulse-spectrum/preview.gif"
 }

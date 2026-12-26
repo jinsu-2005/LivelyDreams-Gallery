@@ -1,20 +1,21 @@
 {
-  "id": "midnight-rain",
-  "title": "Midnight Rain",
-  "author": "Jinsu J",
-  "author_url": "https://github.com/jinsu-2005",
-  "kind": "web",
-  "tags": [
-    "Rain",
-    "Calm",
-    "Ambient"
-  ],
-  "license": "CC0-1.0",
-  "size_mb": 0.68,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/midnight-rain/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/midnight-rain.zip",
-  "sha256": "9e7b16de118b1487b93c4da022ade9f8927205914dbc4d45d7441fcabdcebaa7",
-  "preview_accent": "#34D399",
-  "bundled_source_hint": "Midnight Rain"
+    "id":  "midnight-rain",
+    "title":  "Midnight Rain",
+    "author":  "Jinsu J",
+    "author_url":  "https://github.com/jinsu-2005",
+    "kind":  "web",
+    "tags":  [
+                 "Rain",
+                 "Calm",
+                 "Ambient"
+             ],
+    "license":  "CC0-1.0",
+    "size_mb":  0.68,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/midnight-rain/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/midnight-rain.zip",
+    "sha256":  "9e7b16de118b1487b93c4da022ade9f8927205914dbc4d45d7441fcabdcebaa7",
+    "preview_accent":  "#34D399",
+    "bundled_source_hint":  "Midnight Rain",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/midnight-rain/preview.gif"
 }

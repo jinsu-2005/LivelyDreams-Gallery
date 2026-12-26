@@ -1,20 +1,21 @@
 {
-  "id": "yor-forger-broken-mirror",
-  "title": "Yor Forger Broken Mirror",
-  "author": "Community",
-  "author_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery",
-  "kind": "web",
-  "tags": [
-    "Interactive",
-    "Audio Reactive",
-    "Anime"
-  ],
-  "license": "Community",
-  "size_mb": 6.62,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/yor-forger-broken-mirror/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/yor-forger-broken-mirror.zip",
-  "sha256": "458436148152a26a51bab78c5919751a614bb5077be9e53742651c3be14ecf6a",
-  "preview_accent": "#EF4444",
-  "bundled_source_hint": "Yor Forger Broken Mirror"
+    "id":  "yor-forger-broken-mirror",
+    "title":  "Yor Forger Broken Mirror",
+    "author":  "Community",
+    "author_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery",
+    "kind":  "web",
+    "tags":  [
+                 "Interactive",
+                 "Audio Reactive",
+                 "Anime"
+             ],
+    "license":  "Community",
+    "size_mb":  6.66,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/yor-forger-broken-mirror/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/yor-forger-broken-mirror.zip",
+    "sha256":  "0480c0178509376a88d5182c07b5dd0ed3beffa6d61efeeddbf46455ca2553d2",
+    "preview_accent":  "#EF4444",
+    "bundled_source_hint":  "Yor Forger Broken Mirror",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/yor-forger-broken-mirror/preview.gif"
 }

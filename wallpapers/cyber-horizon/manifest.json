@@ -1,20 +1,21 @@
 {
-  "id": "cyber-horizon",
-  "title": "Cyber Horizon",
-  "author": "Jinsu J",
-  "author_url": "https://github.com/jinsu-2005",
-  "kind": "web",
-  "tags": [
-    "Synthwave",
-    "Interactive",
-    "Shader"
-  ],
-  "license": "CC0-1.0",
-  "size_mb": 0.4,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/cyber-horizon/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/cyber-horizon.zip",
-  "sha256": "573392cb74e8edd8670f9fa5ea4f1a5e760ccfdc234522e5265dafa98aa32aef",
-  "preview_accent": "#F472B6",
-  "bundled_source_hint": "Cyber Horizon"
+    "id":  "cyber-horizon",
+    "title":  "Cyber Horizon",
+    "author":  "Jinsu J",
+    "author_url":  "https://github.com/jinsu-2005",
+    "kind":  "web",
+    "tags":  [
+                 "Synthwave",
+                 "Interactive",
+                 "Shader"
+             ],
+    "license":  "CC0-1.0",
+    "size_mb":  0.4,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/cyber-horizon/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/cyber-horizon.zip",
+    "sha256":  "573392cb74e8edd8670f9fa5ea4f1a5e760ccfdc234522e5265dafa98aa32aef",
+    "preview_accent":  "#F472B6",
+    "bundled_source_hint":  "Cyber Horizon",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/cyber-horizon/preview.gif"
 }

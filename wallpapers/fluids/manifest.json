@@ -1,21 +1,22 @@
 {
-  "id": "fluids",
-  "title": "Fluids",
-  "author": "PavelDoGreat",
-  "author_url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
-  "kind": "web",
-  "tags": [
-    "Audio Reactive",
-    "Interactive",
-    "Fluid",
-    "WebGL"
-  ],
-  "license": "MIT",
-  "size_mb": 1.12,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluids/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/fluids.zip",
-  "sha256": "564ed651943ba43b0dd39bd420b354e050d5510dfa06bb9f283508deb330263d",
-  "preview_accent": "#EC4899",
-  "bundled_source_hint": "Fluids"
+    "id":  "fluids",
+    "title":  "Fluids",
+    "author":  "PavelDoGreat",
+    "author_url":  "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+    "kind":  "web",
+    "tags":  [
+                 "Audio Reactive",
+                 "Interactive",
+                 "Fluid",
+                 "WebGL"
+             ],
+    "license":  "MIT",
+    "size_mb":  1.12,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluids/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/fluids.zip",
+    "sha256":  "564ed651943ba43b0dd39bd420b354e050d5510dfa06bb9f283508deb330263d",
+    "preview_accent":  "#EC4899",
+    "bundled_source_hint":  "Fluids",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/fluids/preview.gif"
 }

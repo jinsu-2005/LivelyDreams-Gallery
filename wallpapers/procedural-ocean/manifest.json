@@ -1,21 +1,22 @@
 {
-  "id": "procedural-ocean",
-  "title": "Procedural Ocean",
-  "author": "afl_ext",
-  "author_url": "https://www.shadertoy.com/view/MdXyzX",
-  "kind": "web",
-  "tags": [
-    "Shader",
-    "WebGL",
-    "Ocean",
-    "Ambient"
-  ],
-  "license": "MIT",
-  "size_mb": 0.79,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/procedural-ocean/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/procedural-ocean.zip",
-  "sha256": "44b10a01198c51531957093802911352463f31725d6efedffa70a8e6bee7c89b",
-  "preview_accent": "#0EA5E9",
-  "bundled_source_hint": "Procedural Ocean"
+    "id":  "procedural-ocean",
+    "title":  "Procedural Ocean",
+    "author":  "afl_ext",
+    "author_url":  "https://www.shadertoy.com/view/MdXyzX",
+    "kind":  "web",
+    "tags":  [
+                 "Shader",
+                 "WebGL",
+                 "Ocean",
+                 "Ambient"
+             ],
+    "license":  "MIT",
+    "size_mb":  0.79,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/procedural-ocean/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/procedural-ocean.zip",
+    "sha256":  "44b10a01198c51531957093802911352463f31725d6efedffa70a8e6bee7c89b",
+    "preview_accent":  "#0EA5E9",
+    "bundled_source_hint":  "Procedural Ocean",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/procedural-ocean/preview.gif"
 }

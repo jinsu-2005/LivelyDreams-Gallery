@@ -1,20 +1,21 @@
 {
-  "id": "the-drive-home",
-  "title": "The Drive Home",
-  "author": "BigWIngs",
-  "author_url": "https://www.shadertoy.com/view/MdfBRX",
-  "kind": "web",
-  "tags": [
-    "Rain",
-    "Shader",
-    "Night"
-  ],
-  "license": "CC-BY-NC-SA-3.0",
-  "size_mb": 0.46,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/the-drive-home/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/the-drive-home.zip",
-  "sha256": "bf1ac625214fcf9132539caf927722297a7c5f4d2227ed7962eb64988fed9833",
-  "preview_accent": "#F59E0B",
-  "bundled_source_hint": "The Drive Home"
+    "id":  "the-drive-home",
+    "title":  "The Drive Home",
+    "author":  "BigWIngs",
+    "author_url":  "https://www.shadertoy.com/view/MdfBRX",
+    "kind":  "web",
+    "tags":  [
+                 "Rain",
+                 "Shader",
+                 "Night"
+             ],
+    "license":  "CC-BY-NC-SA-3.0",
+    "size_mb":  0.46,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/the-drive-home/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/the-drive-home.zip",
+    "sha256":  "bf1ac625214fcf9132539caf927722297a7c5f4d2227ed7962eb64988fed9833",
+    "preview_accent":  "#F59E0B",
+    "bundled_source_hint":  "The Drive Home",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/the-drive-home/preview.gif"
 }

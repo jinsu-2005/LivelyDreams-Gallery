@@ -1,20 +1,21 @@
 {
-  "id": "heartfelt-rain",
-  "title": "Heartfelt Rain",
-  "author": "BigWIngs",
-  "author_url": "https://www.shadertoy.com/view/ltffzl",
-  "kind": "web",
-  "tags": [
-    "Rain",
-    "Shader",
-    "Ambient"
-  ],
-  "license": "MIT",
-  "size_mb": 3.37,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/heartfelt-rain/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/heartfelt-rain.zip",
-  "sha256": "5e11ec47455c0af7d8728c81fe1ac5359bb33d60b41ffc8e6d77ac2b66e99b47",
-  "preview_accent": "#818CF8",
-  "bundled_source_hint": "Heartfelt Rain"
+    "id":  "heartfelt-rain",
+    "title":  "Heartfelt Rain",
+    "author":  "BigWIngs",
+    "author_url":  "https://www.shadertoy.com/view/ltffzl",
+    "kind":  "web",
+    "tags":  [
+                 "Rain",
+                 "Shader",
+                 "Ambient"
+             ],
+    "license":  "MIT",
+    "size_mb":  3.37,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/heartfelt-rain/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/heartfelt-rain.zip",
+    "sha256":  "5e11ec47455c0af7d8728c81fe1ac5359bb33d60b41ffc8e6d77ac2b66e99b47",
+    "preview_accent":  "#818CF8",
+    "bundled_source_hint":  "Heartfelt Rain",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/heartfelt-rain/preview.gif"
 }

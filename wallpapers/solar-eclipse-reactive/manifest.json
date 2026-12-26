@@ -1,21 +1,22 @@
 {
-  "id": "solar-eclipse-reactive",
-  "title": "Solar Eclipse Reactive",
-  "author": "Jinsu J",
-  "author_url": "https://github.com/jinsu-2005",
-  "kind": "web",
-  "tags": [
-    "Audio Reactive",
-    "Space",
-    "Eclipse",
-    "Interactive"
-  ],
-  "license": "CC0-1.0",
-  "size_mb": 0.63,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/solar-eclipse-reactive/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/solar-eclipse-reactive.zip",
-  "sha256": "2f445815b9dc56aa53354cd32c9c3faa746f005ab6c1706cbb54fc3b03e3afaa",
-  "preview_accent": "#FB923C",
-  "bundled_source_hint": "Solar Eclipse Reactive"
+    "id":  "solar-eclipse-reactive",
+    "title":  "Solar Eclipse Reactive",
+    "author":  "Jinsu J",
+    "author_url":  "https://github.com/jinsu-2005",
+    "kind":  "web",
+    "tags":  [
+                 "Audio Reactive",
+                 "Space",
+                 "Eclipse",
+                 "Interactive"
+             ],
+    "license":  "CC0-1.0",
+    "size_mb":  0.63,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/solar-eclipse-reactive/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/solar-eclipse-reactive.zip",
+    "sha256":  "2f445815b9dc56aa53354cd32c9c3faa746f005ab6c1706cbb54fc3b03e3afaa",
+    "preview_accent":  "#FB923C",
+    "bundled_source_hint":  "Solar Eclipse Reactive",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/solar-eclipse-reactive/preview.gif"
 }

@@ -1,20 +1,21 @@
 {
-  "id": "rain",
-  "title": "Rain",
-  "author": "rocksdanister",
-  "author_url": "https://github.com/rocksdanister/lively",
-  "kind": "web",
-  "tags": [
-    "Rain",
-    "Interactive",
-    "Shader"
-  ],
-  "license": "CC-BY-NC-SA-3.0",
-  "size_mb": 3.42,
-  "resolution": "Responsive Web",
-  "thumb_url": "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/rain/thumb.png",
-  "download_url": "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/rain.zip",
-  "sha256": "05fd35b33371b576b384faa7c794f49a883230f46267b94d1178f7ab71f21584",
-  "preview_accent": "#60A5FA",
-  "bundled_source_hint": "Rain"
+    "id":  "rain",
+    "title":  "Rain",
+    "author":  "rocksdanister",
+    "author_url":  "https://github.com/rocksdanister/lively",
+    "kind":  "web",
+    "tags":  [
+                 "Rain",
+                 "Interactive",
+                 "Shader"
+             ],
+    "license":  "CC-BY-NC-SA-3.0",
+    "size_mb":  3.42,
+    "resolution":  "Responsive Web",
+    "thumb_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/rain/thumb.png",
+    "download_url":  "https://github.com/jinsu-2005/LivelyDreams-Gallery/releases/download/v1.0.0/rain.zip",
+    "sha256":  "05fd35b33371b576b384faa7c794f49a883230f46267b94d1178f7ab71f21584",
+    "preview_accent":  "#60A5FA",
+    "bundled_source_hint":  "Rain",
+    "preview_url":  "https://jinsu-2005.github.io/LivelyDreams-Gallery/wallpapers/rain/preview.gif"
 }

@@ -35,6 +35,8 @@ jobs:
               dst_wp.mkdir(parents=True, exist_ok=True)
               for img in p.parent.glob("thumb.*"):
                   shutil.copy2(img, dst_wp / img.name)
+              for gif in p.parent.glob("preview.gif"):
+                  shutil.copy2(gif, dst_wp / gif.name)
 
           themes = [
               json.loads(p.read_text(encoding="utf-8"))
