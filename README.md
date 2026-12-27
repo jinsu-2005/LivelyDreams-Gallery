@@ -4,6 +4,7 @@
   <p>Free, open, SHA-256 verified live wallpapers and themes synced straight into the app's <strong>Discover</strong> tab.</p>
 
   <p>
+    <a href="https://apps.microsoft.com/detail/9NJH2DT493S4"><img src="https://img.shields.io/badge/Microsoft%20Store-Available%20Now-0078d4?style=flat-square&logo=microsoftstore&logoColor=white" alt="Get LivelyDreams on Microsoft Store" /></a>
     <a href="https://jinsu-2005.github.io/LivelyDreams-Gallery/"><img src="https://img.shields.io/badge/browse-live%20gallery-34D399?style=flat-square" alt="Browse Live Gallery" /></a>
     <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new/choose"><img src="https://img.shields.io/badge/submit-wallpaper%20%2F%20theme-38BDF8?style=flat-square" alt="Submit Wallpaper or Theme" /></a>
     <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/actions/workflows/build-catalog.yml"><img src="https://github.com/jinsu-2005/LivelyDreams-Gallery/actions/workflows/build-catalog.yml/badge.svg" alt="Build Catalog" /></a>
@@ -12,6 +13,7 @@
   </p>
 
   <p>
+    <a href="https://apps.microsoft.com/detail/9NJH2DT493S4"><strong>Get LivelyDreams (Microsoft Store)</strong></a> ·
     <a href="https://jinsu-2005.github.io/LivelyDreams-Gallery/"><strong>Browse Web Gallery</strong></a> ·
     <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=submit-wallpaper.yml"><strong>Submit a Wallpaper</strong></a> ·
     <a href="https://github.com/jinsu-2005/LivelyDreams-Gallery/issues/new?template=submit-theme.yml"><strong>Submit a Theme</strong></a> ·
